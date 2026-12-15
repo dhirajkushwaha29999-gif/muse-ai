@@ -35,7 +35,7 @@ client.on("message", async (msg) => {
     text === "hello"
   ) {
     const reply = [
-      "नमस्ते! 🙏 *1 Billion AI Tokens + Proton VPN (₹199)* बंडल में आपकी रुचि के लिए धन्यवाद।",
+      "नमस्ते! 🙏 *Muse.ai (1 Billion Tokens) + Proton VPN (₹199)* बंडल में आपकी रुचि के लिए धन्यवाद।",
       "",
       "ऑर्डर पूरा करने के लिए कृपया ये 2 चीज़ें भेजें:",
       "1️⃣ आपका *Email ID*",

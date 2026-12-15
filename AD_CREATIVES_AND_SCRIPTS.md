@@ -40,7 +40,7 @@
 >
 > 👇 अभी **Send Message** या लिंक पर क्लिक करके 5 मिनट में सेटअप पाएं!
 
-**Headline:** `YouTube Documentary Bundle + Proton VPN — ₹199`
+**Headline:** `Muse.ai (1B Tokens) + Proton VPN — ₹199`
 
 ---
 

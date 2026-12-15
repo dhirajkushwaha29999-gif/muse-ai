@@ -1,0 +1,53 @@
+const { Client, LocalAuth } = require("whatsapp-web.js");
+const qrcode = require("qrcode-terminal");
+
+// Configure your UPI ID and price here
+const UPI_ID = process.env.UPI_ID || "YOUR_UPI_ID@upi";
+const PRICE_INR = "300";
+
+const client = new Client({
+  authStrategy: new LocalAuth(),
+});
+
+client.on("qr", (qr) => {
+  console.log("Scan this QR code with your WhatsApp Business app:");
+  qrcode.generate(qr, { small: true });
+});
+
+client.on("ready", () => {
+  console.log("WhatsApp Sales Bot is live and ready for Meta Ads leads!");
+});
+
+client.on("message", async (msg) => {
+  if (msg.fromMe || msg.from.endsWith("@g.us")) return;
+
+  const text = (msg.body || "").trim().toLowerCase();
+
+  // Trigger auto-reply for new ad leads or price/token inquiries
+  if (
+    text.includes("ai") ||
+    text.includes("token") ||
+    text.includes("300") ||
+    text.includes("price") ||
+    text.includes("नमस्ते") ||
+    text === "hi" ||
+    text === "hello"
+  ) {
+    const reply = [
+      `नमस्ते! 🙏 *1 Million AI Tokens (₹${PRICE_INR})* एक्टिवेट करने के लिए धन्यवाद।`,
+      "",
+      "कृपया ये 2 चीज़ें भेजें:",
+      "1️⃣ आपका *Email ID* (जिस पर टोकन चाहिए)",
+      `2️⃣ *₹${PRICE_INR} UPI पेमेंट* का स्क्रीनशॉट`,
+      "",
+      `💳 *UPI ID:* \`${UPI_ID}\``,
+      "",
+      "पेमेंट मिलते ही 5–10 मिनट में आपका अकाउंट एक्टिवेट हो जाएगा! ✅",
+    ].join("\n");
+
+    await msg.reply(reply);
+    console.log(`[Lead Reply Sent] To: ${msg.from}`);
+  }
+});
+
+client.initialize();

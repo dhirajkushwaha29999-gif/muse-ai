@@ -1,59 +1,61 @@
-# Meta Ads Creatives, Scripts & WhatsApp SOP
+# Meta Ads Creatives, Scripts & WhatsApp SOP (YouTube Documentary + Proton VPN Angle)
 
 ## 1. Meta Ads Manager Setup (India)
-- **Campaign Objective:** `Engagement` (Conversion Location: **Messaging Apps** → WhatsApp / Instagram) OR `Leads` (if using `landing-page/index.html` with Meta Pixel).
-- **Daily Budget:** ₹300/day (Advantage+ Placements or **Instagram Reels + Stories + Facebook Reels** only).
-- **Location:** India
-- **Age:** 18 – 35
-- **Detailed Targeting:**
-  - `Artificial intelligence`, `Content creation`, `Music production`, `Freelancing`, `Video editing`, `Digital marketing`
-- **Creative Format:** 9:16 Vertical Video (15–25 seconds, with bold Hindi/Hinglish captions).
+- **Campaign Objective:** `Engagement` (Conversion Location: **Messaging Apps** → WhatsApp) OR `Leads` (Landing Page with Meta Pixel).
+- **₹1,000 Budget Split:**
+  - **Phase 1 (₹200 Warmup):** 1 दिन के लिए ₹200 Engagement/Reel Views से पेज वार्मअप।
+  - **Phase 2 (₹800 Sales):** ₹250–₹300/दिन विनिंग Reel पर WhatsApp/Landing Page लीड्स के लिए।
+- **Location:** India | **Age:** 18 – 35
+- **Detailed Targeting:** `YouTube`, `Video editing`, `Content creation`, `Documentary`, `Artificial intelligence`, `Freelancing`
 
 ---
 
-## 2. Three High-Converting Reel Scripts
+## 2. Three High-Converting Reel Scripts (YouTube + Documentary + VPN)
 
-### Script 1: Problem + Price Shock (Best for Cold Traffic)
-- **0–3s (Hook):** *"AI tools के लिए ₹2,000–₹3,000 हर महीने क्यों दे रहे हो?"* (Screen: Show expensive AI pricing page)
-- **3–12s (Demo):** *"इस AI टूल से आप कुछ ही सेकंड में प्रो-लेवल काम कर सकते हो — और वो भी 1 Million Tokens के साथ!"* (Screen: Fast screen recording of the AI tool generating output)
-- **12–18s (Offer & CTA):** *"अभी सिर्फ ₹199 में 1 Billion Tokens + Proton VPN पाएं (या ₹349 में 3 Billion Tokens)। नीचे 'Send Message' पर क्लिक करें!"*
+### Script 1: YouTube Earning + Documentary Hook (Best Performer)
+- **0–3s (Hook):** *"अगर आप सच में YouTube से पैसे कमाना चाहते हो, तो लॉन्ग-फॉर्मेट डॉक्यूमेंट्री वीडियो बनाना सीखो!"*
+- **3–12s (Problem + Solution):** *"लेकिन जो सबसे पावरफुल AI वीडियो टूल है, वो भारत में सीधे नहीं चलता। इसलिए हम आपको दे रहे हैं **Proton VPN सब्सक्रिप्शन + 1 Billion AI Tokens** — ताकि आप मिनटों में प्रो-लेवल डॉक्यूमेंट्री बना सको।"*
+- **12–18s (Offer & CTA):** *"सिर्फ ₹199 में 1 Billion Tokens + Proton VPN (या ₹349 में 3 Billion)। अभी नीचे 'Send Message' पर क्लिक करें!"*
 
-### Script 2: Curiosity + Speed
-- **0–3s (Hook):** *"सिर्फ ₹300 में 1 Million AI Tokens? सच में!"*
-- **3–12s (Demo):** *"अपना खुद का Email ID दो और 5 मिनट में अपने अकाउंट पर 10 लाख टोकन पाओ। कोई झंझट नहीं!"*
-- **12–18s (CTA):** *"ऑफर सीमित समय के लिए है — अभी WhatsApp पर 'AI' लिखकर भेजें।"*
+### Script 2: India Access Problem Solved
+- **0–3s (Hook):** *"भारत में यह AI टूल नहीं चल रहा? अब चलेगा!"*
+- **3–12s (Demo):** *"Proton VPN ऑन करो और सीधे **1 Billion Tokens** यूज़ करके बड़े-बड़े YouTube डॉक्यूमेंट्री और लॉन्ग वीडियो आसानी से एडिट करो।"*
+- **12–18s (CTA):** *"सिर्फ ₹199 में पूरा बंडल — अभी WhatsApp पर मैसेज करें!"*
 
-### Script 3: Creator Angle
-- **0–3s (Hook):** *"अगर आप Reels, YouTube या Freelancing करते हो, तो यह वीडियो सेव कर लो।"*
-- **3–12s (Demo):** *"यह AI टूल आपका घंटों का काम मिनटों में कर देता है। शुरुआत करने के लिए 1 Million Tokens काफी हैं।"*
-- **12–18s (CTA):** *"सिर्फ ₹300 में पाने के लिए अभी DM या WhatsApp करें!"*
+### Script 3: Creator ROI Angle
+- **0–3s (Hook):** *"सिर्फ ₹199 में अपना YouTube डॉक्यूमेंट्री चैनल शुरू करो!"*
+- **3–12s (Demo):** *"1 Billion Tokens + Proton VPN बंडल से घंटों का वीडियो एडिटिंग काम मिनटों में होता है।"*
+- **12–18s (CTA):** *"सिर्फ ₹199 में 1 Billion Tokens + Proton VPN बंडल लेने के लिए अभी DM / WhatsApp करें!"*
 
 ---
 
 ## 3. Meta Ad Copy (Primary Text & Headlines)
 
-**Primary Text Option A:**
-> 🚀 सिर्फ ₹300 में पाएं **1 Million AI Tokens** — सीधे आपके अपने Email ID पर!
-> ✅ तुरंत एक्टिवेशन (5–10 मिनट में)
-> ✅ क्रिएटर्स, स्टूडेंट्स और फ्रीलांसर्स के लिए बेस्ट
-> ✅ कोई महंगा मंथली प्लान नहीं
+**Primary Text:**
+> 🎬 सच में **YouTube से पैसे कमाना** चाहते हैं? लॉन्ग-फॉर्मेट और डॉक्यूमेंट्री वीडियो बनाना अब बेहद आसान है!
 >
-> 👇 अभी **Send Message** पर क्लिक करें और अपना सेटअप बुक करें!
+> भारत में एक्सेस की टेंशन खत्म — हम आपको दे रहे हैं पूरा क्रिएटर बंडल:
+> 🛡️ **Proton VPN सब्सक्रिप्शन** (ताकि भारत से बिना रुकावट चले)
+> ⚡ **1 Billion AI Tokens + Proton VPN:** सिर्फ **₹199**
+>
+> 👇 अभी **Send Message** या लिंक पर क्लिक करके 5 मिनट में सेटअप पाएं!
 
-**Headline:** `1 Million AI Tokens — सिर्फ ₹300 में`
+**Headline:** `YouTube Documentary Bundle + Proton VPN — ₹199`
 
 ---
 
-## 4. WhatsApp Business Quick Replies (Copy-Paste)
+## 4. WhatsApp Business Quick Replies
 
 - **`/welcome` (Greeting):**
-  > नमस्ते! 🙏 1 Million AI Tokens (₹300) एक्टिवेट करने के लिए धन्यवाद।
-  > कृपया ये 2 चीज़ें भेजें:
-  > 1️⃣ आपका **Email ID** (जिस पर टोकन चाहिए)
-  > 2️⃣ **₹300 UPI पेमेंट** का स्क्रीनशॉट
+  > नमस्ते! 🙏 **YouTube Documentary AI Bundle + Proton VPN** में आपकी रुचि के लिए धन्यवाद।
   >
-  > **UPI ID:** `YOUR_UPI_ID@upi`
-  > पेमेंट मिलते ही 5–10 मिनट में आपका अकाउंट एक्टिवेट हो जाएगा! ✅
-
-- **`/done` (Activation Confirmation):**
-  > बधाई हो! 🎉 आपके Email ID पर **1 Million Tokens** सफलतापूर्वक ऐड कर दिए गए हैं। अब आप लॉगिन करके यूज़ कर सकते हैं। कोई भी मदद चाहिए तो बताएं!
+  > 📦 **ऑफर्स:**
+  > • **1 Billion Tokens + Proton VPN:** ₹199
+  > • **3 Billion Tokens + Proton VPN:** ₹349 (Best Value)
+  >
+  > कृपया ये 2 चीज़ें भेजें:
+  > 1️⃣ आपका **Email ID**
+  > 2️⃣ चुने हुए प्लान के **UPI पेमेंट** का स्क्रीनशॉट
+  >
+  > 💳 **UPI ID:** `YOUR_UPI_ID@upi`
+  > पेमेंट मिलते ही 5–10 मिनट में Proton VPN और टोकन एक्टिवेट हो जाएंगे! ✅

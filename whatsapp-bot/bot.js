@@ -35,15 +35,11 @@ client.on("message", async (msg) => {
     text === "hello"
   ) {
     const reply = [
-      "नमस्ते! 🙏 *AI Tokens + Proton VPN* बंडल में आपकी रुचि के लिए धन्यवाद।",
-      "",
-      "📦 *हमारे ऑफर्स:*",
-      "• *1 Billion Tokens + Proton VPN:* ₹199",
-      "• *3 Billion Tokens + Proton VPN:* ₹349 (Best Value)",
+      "नमस्ते! 🙏 *1 Billion AI Tokens + Proton VPN (₹199)* बंडल में आपकी रुचि के लिए धन्यवाद।",
       "",
       "ऑर्डर पूरा करने के लिए कृपया ये 2 चीज़ें भेजें:",
       "1️⃣ आपका *Email ID*",
-      "2️⃣ चुने हुए प्लान के *UPI पेमेंट* का स्क्रीनशॉट",
+      "2️⃣ *₹199 UPI पेमेंट* का स्क्रीनशॉट",
       "",
       `💳 *UPI ID:* \`${UPI_ID}\``,
       "",

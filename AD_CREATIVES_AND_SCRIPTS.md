@@ -16,7 +16,7 @@
 ### Script 1: Problem + Price Shock (Best for Cold Traffic)
 - **0–3s (Hook):** *"AI tools के लिए ₹2,000–₹3,000 हर महीने क्यों दे रहे हो?"* (Screen: Show expensive AI pricing page)
 - **3–12s (Demo):** *"इस AI टूल से आप कुछ ही सेकंड में प्रो-लेवल काम कर सकते हो — और वो भी 1 Million Tokens के साथ!"* (Screen: Fast screen recording of the AI tool generating output)
-- **12–18s (Offer & CTA):** *"अभी सिर्फ ₹300 में अपना 1 Million Token अकाउंट एक्टिवेट करवाएं। नीचे 'Send Message' पर क्लिक करें!"*
+- **12–18s (Offer & CTA):** *"अभी सिर्फ ₹199 में 1 Billion Tokens + Proton VPN पाएं (या ₹349 में 3 Billion Tokens)। नीचे 'Send Message' पर क्लिक करें!"*
 
 ### Script 2: Curiosity + Speed
 - **0–3s (Hook):** *"सिर्फ ₹300 में 1 Million AI Tokens? सच में!"*

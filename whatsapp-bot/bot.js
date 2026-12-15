@@ -3,7 +3,6 @@ const qrcode = require("qrcode-terminal");
 
 // Configure your UPI ID and price here
 const UPI_ID = process.env.UPI_ID || "YOUR_UPI_ID@upi";
-const PRICE_INR = "300";
 
 const client = new Client({
   authStrategy: new LocalAuth(),
@@ -27,22 +26,28 @@ client.on("message", async (msg) => {
   if (
     text.includes("ai") ||
     text.includes("token") ||
-    text.includes("300") ||
+    text.includes("vpn") ||
+    text.includes("199") ||
+    text.includes("349") ||
     text.includes("price") ||
     text.includes("नमस्ते") ||
     text === "hi" ||
     text === "hello"
   ) {
     const reply = [
-      `नमस्ते! 🙏 *1 Million AI Tokens (₹${PRICE_INR})* एक्टिवेट करने के लिए धन्यवाद।`,
+      "नमस्ते! 🙏 *AI Tokens + Proton VPN* बंडल में आपकी रुचि के लिए धन्यवाद।",
       "",
-      "कृपया ये 2 चीज़ें भेजें:",
-      "1️⃣ आपका *Email ID* (जिस पर टोकन चाहिए)",
-      `2️⃣ *₹${PRICE_INR} UPI पेमेंट* का स्क्रीनशॉट`,
+      "📦 *हमारे ऑफर्स:*",
+      "• *1 Billion Tokens + Proton VPN:* ₹199",
+      "• *3 Billion Tokens + Proton VPN:* ₹349 (Best Value)",
+      "",
+      "ऑर्डर पूरा करने के लिए कृपया ये 2 चीज़ें भेजें:",
+      "1️⃣ आपका *Email ID*",
+      "2️⃣ चुने हुए प्लान के *UPI पेमेंट* का स्क्रीनशॉट",
       "",
       `💳 *UPI ID:* \`${UPI_ID}\``,
       "",
-      "पेमेंट मिलते ही 5–10 मिनट में आपका अकाउंट एक्टिवेट हो जाएगा! ✅",
+      "पेमेंट मिलते ही 5–10 मिनट में आपका बंडल एक्टिवेट हो जाएगा! ✅",
     ].join("\n");
 
     await msg.reply(reply);
